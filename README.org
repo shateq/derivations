@@ -1,0 +1,21 @@
+* derivations
+
+** templates
+   `code blocks style`
+
+   #+NAME: templates usage
+   #+BEGIN_SRC shell
+   nix flake show templates
+   nix flake init -t derivations#parts
+   #+END_SRC
+
+   Refer to [[https://nix.dev/manual/nix/2.34/command-ref/new-cli/nix3-flake-init.html][nix manual]] 
+   for descriptions of this functionality.
+
+*** listing of
+    - parts
+    - c
+    - typst
+
+** Licensing
+   Need to educate oneselves

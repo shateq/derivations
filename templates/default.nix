@@ -1,8 +1,13 @@
-{
-  parts = {
-    path = ./parts;
-    description = "hello world";
-    welcomeText = ''go with'';
+rec {
+  default = parts;
+
+  c = {
+    path = ./c;
+    description = "C project";
   };
 
+  parts = {
+    path = ./parts;
+    description = "Flake-parts devShell flake";
+  };
 }
