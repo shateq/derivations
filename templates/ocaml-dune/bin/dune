@@ -1,0 +1,4 @@
+(executable
+ (public_name ocaml-dune-template)
+ (name main)
+ (libraries ocaml_dune_template))
